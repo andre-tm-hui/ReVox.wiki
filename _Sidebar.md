@@ -2,6 +2,6 @@
 
 [Setup Guide](https://github.com/andre-tm-hui/VirtualSnS/wiki/Setup-Guide)
 
-    [Installation](https://github.com/andre-tm-hui/VirtualSnS/wiki/Installation)
+[Installation](https://github.com/andre-tm-hui/VirtualSnS/wiki/Installation)
 
-    [Usage](https://github.com/andre-tm-hui/VirtualSnS/wiki/Usage)
+[Usage](https://github.com/andre-tm-hui/VirtualSnS/wiki/Usage)
