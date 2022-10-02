@@ -1,1 +1,8 @@
-Install
+## Prerequisites:
+* Windows 10 (Not tested with Windows 11)
+* [VB-Audio Cable](https://vb-audio.com/Cable/)
+
+## Instructions:
+1. Download the latest release from [here](https://github.com/andre-tm-hui/VirtualSnS/releases)
+2. Extract the .zip file to a folder of your choice
+3. Run the .exe file inside the "VirtualSnS" folder
