@@ -6,12 +6,15 @@ To add a hotkey:
 *insert image of button*
 2. When the hotkey item shows "Listening", press any keyboard key to set the hotkey
 *insert image of hotkey item*
+To remove a hotkey:
+1. Select the hotkey by clicking on it in the list - it will be highlighted blue if selected.
+2. Press the "-" button
 
 ## Soundboard:
 ### Usage:
 * Press the hotkey to play the audio clip saved to the hotkey
 > If no audio clip is saved to the hotkey yet, you can hold the hotkey down to start recording a clip, and release the hotkey to stop recording
-* To overwrite an existing clip, hold "Alt"+"*your hotkey here* to start recording, and release to stop
+* To overwrite an existing clip, hold "Alt"+"*your hotkey here*" to start recording, and release to stop
 * To change settings for a hotkey, select the hotkey in the list first
 #### Settings:
 1. Record Mic - Toggle whether or not this hotkey records input audio (from your microphone/audio interface)
