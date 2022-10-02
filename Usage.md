@@ -1,4 +1,3 @@
-# Basic Usage:
 ## Interface:
 Both the soundboard and voice changer use a similar interface for adding and removing hotkeys.
 *insert image of interface*
