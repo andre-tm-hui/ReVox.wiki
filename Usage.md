@@ -51,3 +51,5 @@ This setting allows you to see what voice effects are currently enabled. You can
 Toggle this to change whether the app starts with Windows (recommended).
 ### Reset:
 Also accessible from the taskbar when right-clicking the ReVox icon, it resets the audio. Use it to troubleshoot audio glitches.
+
+> Usage with RTX Voice: set your system default output device (Windows Taskbar>Sound>Recording) to "NVIDIA Broadcast", and in the NVIDIA software, set the input device to your microphone/audio interface.
