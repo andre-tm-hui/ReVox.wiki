@@ -46,9 +46,11 @@ This setting is useful for people who record/livestream. It makes it possible to
 4. In the ReVox app, set the output device to your headphones/audio interface
 5. In your recording software (OBS etc.), make sure the system audio device is set to your system default
 > If you use an external monitor, you can set that as your default output device and mute the monitor. It is also recommended that you turn off auto-sleep for your screens.
+
 > Usage with RTX Voice: set your system default output device (Windows Taskbar>Sound>Recording) to "NVIDIA Broadcast", and in the NVIDIA software, set the input device to your microphone/audio interface.
 ### HUD Position:
 This setting allows you to see what voice effects are currently enabled. You can click on any of the light grey boxes to set the HUD position, and you can click on the currently active position to disable the HUD entirely.
+> Only works with Windowed/Borderless Fullscreen apps. Does not work for Exclusive Fullscreen apps.
 ### Start With Windows:
 Toggle this to change whether the app starts with Windows (recommended).
 ### Reset:
