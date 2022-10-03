@@ -86,6 +86,7 @@ This setting is useful for people who record/livestream. It makes it possible to
 
 > Usage with RTX Voice: set your system default output device (Windows Taskbar>Sound>Recording) to "NVIDIA Broadcast", and in the NVIDIA software, set the input device to your microphone/audio interface.
 <p align="center"><image src="https://github.com/andre-tm-hui/VirtualSnS/blob/master/images/recordingdevices.png" width="30%"></image></p>
+
 ### HUD Position:
 This setting allows you to see what voice effects are currently enabled. You can click on any of the light grey boxes to set the HUD position, and you can click on the currently active position to disable the HUD entirely.
 > Only works with Windowed/Borderless Fullscreen apps. Does not work for Exclusive Fullscreen apps.
