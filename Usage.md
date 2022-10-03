@@ -78,6 +78,8 @@ This setting is useful for people who record/livestream. It makes it possible to
 <p align="center"><image src="https://github.com/andre-tm-hui/VirtualSnS/blob/master/images/playbackdevices.png" width="30%"></image></p>
 
 3. Set any device other than your headphones/audio interface/virtual audio cable as the default device
+<p align="center"><image src="https://github.com/andre-tm-hui/VirtualSnS/blob/master/images/cableinput.png" width="30%"></image></p>
+
 4. In the ReVox app, set the output device to your headphones/audio interface
 5. In your recording software (OBS etc.), make sure the system audio device is set to your system default
 > If you use an external monitor, you can set that as your default output device and mute the monitor. It is also recommended that you turn off auto-sleep for your screens.
