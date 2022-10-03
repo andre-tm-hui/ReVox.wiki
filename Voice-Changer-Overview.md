@@ -1,0 +1,18 @@
+## Reverb
+Make it sound like you're in a big room.
+
+1. Wet/Dry: Change how loud your voice is versus how loud the reverb is
+2. Roomsize: Change how "big" the room is - the larger the room, the more emphasized the reverb
+3. Width: Change how "wide" the room is - a lower value means the reverb is more concentrated in front of you, and vice versa
+4. Damp: Change how quickly the reverb is dampened - how fast it decays
+
+## Autotune
+Sound like classic T-Pain.
+
+1. Key: Change which key the autotuner tunes your voice to. You can assign which notes are included manually, or select from a drop-down list
+2. *WIP* Speed: Change how quickly your voice is tuned. Use this to achieve a more subtle autotune
+
+## Pitch Shifter
+Raise and lower your pitch.
+
+1. Offset: Set your pitch offset, up to 12 semitones (1 octave) either direction.
