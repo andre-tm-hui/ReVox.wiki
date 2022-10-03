@@ -14,5 +14,12 @@
 <li><a href="https://github.com/andre-tm-hui/VirtualSnS/wiki/Usage#other-settings">Other Settings</a></li>
 </ul>
 </li>
+<a href="https://github.com/andre-tm-hui/VirtualSnS/wiki/Voice-Changer-Overview">Voice Changer Overview</a>
+<ul style="list-style-type: square;">
+<li><a href="https://github.com/andre-tm-hui/VirtualSnS/wiki/Voice-Changer-Overview#reverb">Reverb</a></li>
+<li><a href="https://github.com/andre-tm-hui/VirtualSnS/wiki/Voice-Changer-Overview#autotune">Autotune</a></li>
+<li><a href="https://github.com/andre-tm-hui/VirtualSnS/wiki/Voice-Changer-Overview#pitch-shifter">Pitch Shifter</a></li>
+</ul>
+</li>
 <li><a href="https://github.com/andre-tm-hui/VirtualSnS/wiki/FAQ">FAQ</a></li>
 </ul>
