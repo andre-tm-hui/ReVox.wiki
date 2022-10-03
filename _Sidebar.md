@@ -1,9 +1,18 @@
-* [Home][home]
-* [Installation][install]
-* [Usage][usage]
-* [FAQ][faq]
-
-[home]: https://github.com/andre-tm-hui/VirtualSnS/wiki
-[install]: https://github.com/andre-tm-hui/VirtualSnS/wiki/Installation
-[usage]: https://github.com/andre-tm-hui/VirtualSnS/wiki/Usage
-[faq]: https://github.com/andre-tm-hui/VirtualSnS/wiki/FAQ
+<ul style="list-style-type: square;">
+<li><a href="https://github.com/andre-tm-hui/VirtualSnS/wiki">Home</a></li>
+<li>
+<a href="https://github.com/andre-tm-hui/VirtualSnS/wiki/Installation">Installation</a>
+<ul style="list-style-type: square;">
+</ul>
+</li>
+<li>
+<a href="https://github.com/andre-tm-hui/VirtualSnS/wiki/Usage">Usage</a>
+<ul style="list-style-type: square;">
+<li><a href="https://github.com/andre-tm-hui/VirtualSnS/wiki/Usage#interface">Interface</a></li>
+<li><a href="https://github.com/andre-tm-hui/VirtualSnS/wiki/Usage#soundboard">Soundboard</a></li>
+<li><a href="https://github.com/andre-tm-hui/VirtualSnS/wiki/Usage#voice-changer">Voice Changer</a></li>
+<li><a href="https://github.com/andre-tm-hui/VirtualSnS/wiki/Usage#other-settings">Other Settings</a></li>
+</ul>
+</li>
+<li><a href="https://github.com/andre-tm-hui/VirtualSnS/wiki/FAQ">FAQ</a></li>
+</ul>
