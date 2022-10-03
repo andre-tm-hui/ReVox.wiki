@@ -6,6 +6,7 @@ To add a hotkey:
 *insert image of button*
 2. When the hotkey item shows "Listening", press any keyboard key to set the hotkey
 *insert image of hotkey item*
+
 To remove a hotkey:
 1. Select the hotkey by clicking on it in the list - it will be highlighted blue if selected.
 2. Press the "-" button
