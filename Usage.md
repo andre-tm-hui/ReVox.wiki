@@ -69,6 +69,8 @@ This app includes separate sliders for the soundboard and voice changer, allowin
 > For both the Soundboard and Voice Changer, settings are changed dynamically and are automatically applied/saved
 
 ## Other Settings:
+<p align="center"><image src="https://github.com/andre-tm-hui/VirtualSnS/blob/master/images/settings.png" width="60%"></image></p>
+
 ### Output Device:
 This setting is useful for people who record/livestream. It makes it possible to split the system audio across two devices, where the device specified in this setting can also carry monitoring audio for the soundboard/voice changer. To set it up:
 1. In your Windows taskbar, right click the speaker/sound icon, and click "Sounds"
