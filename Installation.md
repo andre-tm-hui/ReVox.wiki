@@ -1,5 +1,6 @@
 ## Prerequisites:
 * Windows 10 (Not tested with Windows 11)
+* [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist)
 * [VB-Audio Cable](https://vb-audio.com/Cable/)
 
 ## Instructions:
