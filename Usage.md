@@ -22,6 +22,7 @@ Both the soundboard and voice changer use a similar interface for adding and rem
 #### To rebind a hotkey:
 1. Click on the right box containing the assigned key of the hotkey
 2. When the box shows "Listening", press any unassigned keyboard key of your choice to reassign
+> Press "Backspace" to unbind a key, and "Escape" to cancel rebinding
 
 <p align="center"><image src="https://github.com/andre-tm-hui/VirtualSnS/blob/master/images/rebind.gif" width="60%"></image></p>
 
