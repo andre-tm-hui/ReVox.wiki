@@ -4,6 +4,6 @@
 * [VB-Audio Cable](https://vb-audio.com/Cable/)
 
 ## Instructions:
-1. Download the latest release from [here](https://github.com/andre-tm-hui/VirtualSnS/releases)
+1. Download the latest release from [here](https://github.com/andre-tm-hui/ReVox/releases)
 2. Extract the .zip file to a folder of your choice
-3. Run the .exe file inside the "VirtualSnS" folder
+3. Run the .exe file inside the "ReVox" folder
