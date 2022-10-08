@@ -42,7 +42,7 @@ This app includes separate sliders for the soundboard and voice changer, allowin
 * To overwrite an existing clip, hold "Alt"+"*your hotkey here*" to start recording, and release to stop
 * To change settings for a hotkey, select the hotkey in the list first
 
-#### Settings:
+### Settings:
 <p align="center"><image src="https://github.com/andre-tm-hui/VirtualSnS/blob/master/images/soundboardsettings.png" width="60%"></image></p>
 
 1. Record Mic - Toggle whether or not this hotkey records input audio (from your microphone/audio interface)
@@ -50,7 +50,7 @@ This app includes separate sliders for the soundboard and voice changer, allowin
 3. Overlay - Toggle whether or not spamming the hotkey cuts off previous instances of the audio clip. Disable to cut off audio clips
 4. Load a Clip - Select an existing audio clip to assign to the hotkey
 
-#### Editing a Clip:
+### Editing a Clip:
 * Drag the bottom-left indicator to set the start position of the clip
 * Drag the top-right indicator to set the end position of the clip
 * Use the play and stop buttons to check your audio
