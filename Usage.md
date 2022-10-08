@@ -26,7 +26,7 @@ Both the soundboard and voice changer use a similar interface for adding and rem
 <p align="center"><image src="https://github.com/andre-tm-hui/VirtualSnS/blob/master/images/rebind.gif" width="60%"></image></p>
 
 > Press "Backspace" to unbind a key, and "Escape" to cancel rebinding
-> <p align="center"><image src="https://github.com/andre-tm-hui/VirtualSnS/blob/master/images/altbinds.gif" width="40%"></image></p>
+> <p align="center"><image src="https://github.com/andre-tm-hui/VirtualSnS/blob/master/images/altbinds.gif" width="50%"></image></p>
 
 ### Audio Monitoring:
 This app includes separate sliders for the soundboard and voice changer, allowing you to hear your soundboard and voice. Turn the slider all the way down to disable monitoring.
