@@ -72,7 +72,7 @@ This app includes separate sliders for the soundboard and voice changer, allowin
 > For both the Soundboard and Voice Changer, settings are changed dynamically and are automatically applied/saved
 
 ## Other Settings:
-<p align="center"><image src="https://github.com/andre-tm-hui/VirtualSnS/blob/master/images/settings.png" width="60%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/VirtualSnS/blob/master/images/settings.gif" width="60%"></image></p>
 
 ### Output Device:
 This setting is useful for people who record/livestream. It makes it possible to split the system audio across two devices, where the device specified in this setting can also carry monitoring audio for the soundboard/voice changer. To set it up:
@@ -99,3 +99,5 @@ This setting allows you to see what voice effects are currently enabled. You can
 Toggle this to change whether the app starts with Windows (recommended).
 ### Reset:
 Also accessible from the taskbar when right-clicking the ReVox icon, it resets the audio. Use it to troubleshoot audio glitches.
+### Check for Updates:
+Automatically scrapes GitHub to see if there's a newer release. If so, it notifies and links you to the latest release. ReVox can also check for updates on startup.
