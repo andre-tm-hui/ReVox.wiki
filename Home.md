@@ -1,7 +1,16 @@
 Welcome to the ReVox wiki! This is where you'll find all the information you need to get you started with ReVox, including setup, usage and more specific details on the voice changer.
 
-## WIP:
-* ...
+## Roadmap:
+### Key Features:
+* Integrated first-time guide
+* N-second pre-record buffer to account for reaction time/delay when starting to record
+* Optional noise suppression and voice EQ
+* (Very low priority) Custom Virtual Audio Cable drivers to reduce number of prerequisites
+### Voice Changer Effects:
+* Autotune - add a retune speed dial
+* Megaphone
+* Distortion
+* Echo
 
 ## Known Bugs/Issues:
 * ...
