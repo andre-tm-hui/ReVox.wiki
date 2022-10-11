@@ -4,6 +4,6 @@
 * [VB-Audio Cable](https://vb-audio.com/Cable/)
 
 ## Instructions:
-1. Download the latest release from [here](https://github.com/andre-tm-hui/ReVox/releases)
+1. Download the latest release from [here](https://github.com/andre-tm-hui/ReVox/releases/download/v1.0.0-beta/ReVox-v1.0.0-beta.zip)
 2. Extract the .zip file to a folder of your choice
 3. Run the .exe file inside the "ReVox" folder
