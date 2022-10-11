@@ -1,7 +1,7 @@
 ## Prerequisites:
 * Windows 10 (Not tested with Windows 11)
-* [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist)
-* [VB-Audio Cable](https://vb-audio.com/Cable/)
+* [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist) - Download the x64 version
+* [VB-Audio Cable](https://vb-audio.com/Cable/) - Download, run the installer as administrator, follow the installation wizard and then restart
 
 ## Instructions:
 1. Download the latest release from [here](https://github.com/andre-tm-hui/ReVox/releases/download/v1.0.0-beta/ReVox-v1.0.0-beta.zip)
