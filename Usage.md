@@ -5,36 +5,36 @@ Both the soundboard and voice changer use a similar interface for adding and rem
 1. Press the "+" button
 2. When the hotkey item shows "Listening", press any keyboard key to set the hotkey
 
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/addbind.gif" width="60%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/addbind.gif" width="60%"></image></p>
 
 #### To remove a hotkey:
 1. Select the hotkey by clicking on it in the list - it will be highlighted blue if selected.
 2. Press the "-" button
 
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/removebind.gif" width="60%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/removebind.gif" width="60%"></image></p>
 
 #### To change a hotkey's label:
 1. Click on the left text-box containing the label of a hotkey item
 2. Edit the name
 
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/renamebind.gif" width="60%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/renamebind.gif" width="60%"></image></p>
 
 #### To rebind a hotkey:
 1. Click on the right box containing the assigned key of the hotkey
 2. When the box shows "Listening", press any unassigned keyboard key of your choice to reassign
 
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/rebind.gif" width="60%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/rebind.gif" width="60%"></image></p>
 
 > Press "Backspace" to unbind a key, and "Escape" to cancel rebinding
-> <p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/altbinds.gif" width="50%"></image></p>
+> <p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/altbinds.gif" width="50%"></image></p>
 
 ### Audio Monitoring:
 ReVox includes separate sliders for the soundboard and voice changer, allowing you to hear your soundboard and voice. Turn the slider all the way down to disable monitoring.
 
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/slider.gif" width="10%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/slider.gif" width="10%"></image></p>
 
 ## Soundboard:
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/soundboard.png" width="60%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/soundboard.png" width="60%"></image></p>
 
 ### Usage:
 * Press the hotkey to play the audio clip saved to the hotkey
@@ -43,7 +43,7 @@ ReVox includes separate sliders for the soundboard and voice changer, allowing y
 * To change settings for a hotkey, select the hotkey in the list first
 
 ### Settings:
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/soundboardsettings.png" width="60%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/soundboardsettings.png" width="60%"></image></p>
 
 1. Record Mic - Toggle whether or not this hotkey records input audio (from your microphone/audio interface)
 2. Record System Audio - Toggle whether or not this hotkey records system audio (from a web browser, game, voice chat etc.)
@@ -54,43 +54,43 @@ ReVox includes separate sliders for the soundboard and voice changer, allowing y
 * Drag the bottom-left indicator to set the start position of the clip
 * Drag the top-right indicator to set the end position of the clip
 * Use the play and stop buttons to check your audio
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/editclip.gif" width="45%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/editclip.gif" width="45%"></image></p>
 
 ## Voice Changer:
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/voicefx.png" width="60%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/voicefx.png" width="60%"></image></p>
 
 ### Usage:
 * Press the hotkey to enable the effects assigned to the key
 #### Setting up a Hotkey:
 1. After creating a hotkey, select the hotkey from the list to enable editing
 2. Enable/Disable your effect(s) of choice
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/voicefxedit.gif" width="45%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/voicefxedit.gif" width="45%"></image></p>
 
 > Recommended: To disable all effects, make sure to have a hotkey with no effects enabled
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/voicefxoff.gif" width="60%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/voicefxoff.gif" width="60%"></image></p>
 
 > For both the Soundboard and Voice Changer, settings are changed dynamically and are automatically applied/saved
 
 ## Other Settings:
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/settings.gif" width="60%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/settings.gif" width="60%"></image></p>
 
 ### Output Device:
 This setting is useful for people who record/livestream. It makes it possible to split the system audio across two devices, where the device specified in this setting can also carry monitoring audio for the soundboard/voice changer. To set it up:
 1. In your Windows taskbar, right click the speaker/sound icon, and click "Sounds"
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/opensound.gif" width="40%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/opensound.gif" width="40%"></image></p>
 
 2. Select the "Playback" tab
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/playbackdevices.png" width="30%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/playbackdevices.png" width="30%"></image></p>
 
 3. Set any device other than your headphones/audio interface/virtual audio cable as the default device
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/cableinput.png" width="30%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/cableinput.png" width="30%"></image></p>
 
 4. In ReVox, set the output device to your headphones/audio interface
 5. In your recording software (OBS etc.), make sure the system audio device is set to your system default
 > If you use an external monitor, you can set that as your default output device and mute the monitor. It is also recommended that you turn off auto-sleep for your screens.
 
 > Usage with RTX Voice: set your system default output device (Windows Taskbar>Sound>Recording) to "NVIDIA Broadcast", and in the NVIDIA software, set the input device to your microphone/audio interface.
-<p align="center"><image src="https://github.com/onglez/ReVox/blob/master/images/recordingdevices.png" width="30%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/recordingdevices.png" width="30%"></image></p>
 
 ### HUD Position:
 This setting allows you to see what voice effects are currently enabled. You can click on any of the light grey boxes to set the HUD position, and you can click on the currently active position to disable the HUD entirely.
