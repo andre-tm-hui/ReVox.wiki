@@ -18,5 +18,5 @@ Regardless, if this makes you uncomfortable, feel free to stop here.
 
 ## ReVox Installation:
 1. Download the latest release from [here](https://github.com/andre-tm-hui/ReVox/releases/download/v1.0.0-beta/ReVox-v1.0.0-beta.zip)
-2. Extract the .zip file to a folder of your choice
-3. Run the .exe file inside the "ReVox" folder
+2. Run the installer.
+> If your antivirus is flagging the installer/ReVox as a virus, whitelist it in your respective antivirus software. The process will differ between different antivirus software.
