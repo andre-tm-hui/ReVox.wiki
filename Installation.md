@@ -3,8 +3,15 @@
 * [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist) - Download the x64 version
 * [VB-Audio Cable](https://vb-audio.com/Cable/) - Download and extract the .zip, run the installer as administrator, follow the installation wizard and then restart
 
+## VB-Audio Cable Installation:
+1. Download VB-Audio Cable for Windows.
+2. Extract the .zip file.
+3. Run "VBCABLE_Setup_x64.exe" as administrator.
+4. Follow the setup wizard and install the driver.
+5. Go to your Windows Taskbar, right-click on the speaker and select "Sounds".
+6. Under the "Playback" and "Recording" tabs, make sure that the default device is not a VB-Audio Virtual Cable device. If they are, change the default devices to your normal default device.
+
 ## Instructions:
-> Before starting, make sure your default audio devices aren't set to any VB-Audio Virtual Cable devices.
 1. Download the latest release from [here](https://github.com/andre-tm-hui/ReVox/releases/download/v1.0.0-beta/ReVox-v1.0.0-beta.zip)
 2. Extract the .zip file to a folder of your choice
 3. Run the .exe file inside the "ReVox" folder
