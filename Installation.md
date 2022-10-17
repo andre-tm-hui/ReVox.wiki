@@ -13,7 +13,7 @@ Regardless, if this makes you uncomfortable, feel free to stop here.
 2. Extract the .zip file.
 3. Run "VBCABLE_Setup_x64.exe" as administrator.
 4. Follow the setup wizard and install the driver.
-5. Go to your Windows Taskbar, right-click on the speaker and select "Sounds".
+5. Once installed, go to your Windows Taskbar, right-click on the speaker and select "Sounds".
 6. Under the "Playback" and "Recording" tabs, make sure that the default device is not a VB-Audio Virtual Cable device. If they are, change the default devices to your normal default device.
 
 ## ReVox Installation:
