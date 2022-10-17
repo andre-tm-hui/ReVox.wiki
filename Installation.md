@@ -1,3 +1,8 @@
+## Before you start:
+Some antivirus software may flag ReVox as a virus. I can guarantee that any version of ReVox downloaded from official sources (GitHub, Discord Releases channel) is completely safe. ReVox does not track or send any information anywhere, and only accesses the internet when checking for updates.
+
+Regardless, if this makes you uncomfortable, feel free to stop here.
+
 ## Prerequisites:
 * Windows 10 (Not tested with Windows 11)
 * [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist) - Download the x64 version
