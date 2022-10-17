@@ -11,7 +11,7 @@
 5. Go to your Windows Taskbar, right-click on the speaker and select "Sounds".
 6. Under the "Playback" and "Recording" tabs, make sure that the default device is not a VB-Audio Virtual Cable device. If they are, change the default devices to your normal default device.
 
-## Instructions:
+## ReVox Installation:
 1. Download the latest release from [here](https://github.com/andre-tm-hui/ReVox/releases/download/v1.0.0-beta/ReVox-v1.0.0-beta.zip)
 2. Extract the .zip file to a folder of your choice
 3. Run the .exe file inside the "ReVox" folder
