@@ -17,7 +17,7 @@
 4. Add a new instance of your class starting at line 5 of fxmanager.cpp. Note that the order at which effects are added does matter, as effects are applied in the order in which they're added to the *fxs* map.
 > Use the following example: *fxs.insert({"_effectNameHere_", std::unique_ptr<IAudioFX>(new _ClassNameHere_(_argumentsHere_))});*
 5. Update the *defaultObj* json object to include your new effect and parameters.
-### Notes:
+## Notes:
 * We set parameter values using integers because it makes more sense for the front end, where all widgets use discrete values. This keeps the front end simple, and makes sure devs don't need to worry about the front end when adding new effects.
 * All names (effect name, parameter names) are case sensitive, and used when generating the front end UI component.
 
@@ -26,7 +26,7 @@ Currently 2 widgets are available. If more specific widgets are needed, let me k
 1. "FXDial" - requires a *min* and *max* argument - a discrete dial, good for settings parameters that lie in a range
 2. "FXKeyPicker" - requires no extra arguments - a 12-key keyboard, with each key representing a bit (least significant is C, most significant is B), useful when the effect relies on note selection.
 
-### *paramType* Struct:
+# *paramType* Struct:
 * *type* - the widget type
 * *unit* - the unit of the parameter
 * *toolTip* - a description of what the parameter does
