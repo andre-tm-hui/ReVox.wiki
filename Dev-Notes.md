@@ -32,3 +32,6 @@ Currently 2 widgets are available. If more specific widgets are needed, let me k
 * *toolTip* - a description of what the parameter does
 * *min* - an integer representing the minimum value this parameter can take
 * *max* - an integer representing the maximum value this parameter can take
+
+***
+### UI Testing:
