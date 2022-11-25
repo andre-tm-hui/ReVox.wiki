@@ -14,7 +14,7 @@ Welcome to the ReVox wiki! This is where you'll find all the information you nee
 * Distortion
 * Echo
 
-## [Follow the Progress!](https://trello.com/b/cNNxJTYr/revox)
+#### [Follow the Progress!](https://trello.com/b/cNNxJTYr/revox)
 
 ## Known Bugs/Issues:
 * ...
