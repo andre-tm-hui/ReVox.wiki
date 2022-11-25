@@ -23,3 +23,6 @@
 </li>
 <li><a href="https://github.com/andre-tm-hui/ReVox/wiki/FAQ">FAQ</a></li>
 </ul>
+</li>
+<li><a href="https://github.com/andre-tm-hui/ReVox/wiki/Dev-Notes">Dev Notes</a></li>
+</ul>
