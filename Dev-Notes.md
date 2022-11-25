@@ -23,3 +23,10 @@
 Currently 2 widgets are available. If more specific widgets are needed, let me know.
 1. "FXDial" - requires a *min* and *max* argument - a discrete dial, good for settings parameters that lie in a range
 2. "FXKeyPicker" - requires no extra arguments - a 12-key keyboard, with each key representing a bit (least significant is C, most significant is B), useful when the effect relies on note selection.
+
+### *paramType* Struct:
+* *type* - the widget type
+* *unit* - the unit of the parameter
+* *toolTip* - a description of what the parameter does
+* *min* - an integer representing the minimum value this parameter can take
+* *max* - an integer representing the maximum value this parameter can take
