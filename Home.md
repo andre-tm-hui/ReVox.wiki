@@ -4,7 +4,7 @@ Welcome to the ReVox wiki! This is where you'll find all the information you nee
 
 ## Roadmap:
 ### Key Features:
-* Integrated first-time guide
+* Logging to file for better debugging/bug reports
 * N-second pre-record buffer to account for reaction time/delay when starting to record
 * Optional noise suppression and voice EQ
 * (Very low priority) Custom Virtual Audio Cable drivers to reduce number of prerequisites
@@ -13,6 +13,8 @@ Welcome to the ReVox wiki! This is where you'll find all the information you nee
 * Megaphone
 * Distortion
 * Echo
+
+## [Follow the Progress!](https://trello.com/b/cNNxJTYr/revox)
 
 ## Known Bugs/Issues:
 * ...
