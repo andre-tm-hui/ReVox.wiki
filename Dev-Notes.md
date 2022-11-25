@@ -36,3 +36,8 @@ Currently 2 widgets are available. If more specific widgets are needed, let me k
 
 ***
 # UI Testing:
+## Basic Functionality:
+* Add Bind
+  * With 0/1+ items in list
+
+## Soundboard:
