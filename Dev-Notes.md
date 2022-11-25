@@ -1,4 +1,4 @@
-#### Adding Voice Changer Effects:
+### Adding Voice Changer Effects:
 ## Files involved:
 * interface/fxmanager.cpp
 * interface/fxmanager.h
