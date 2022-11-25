@@ -21,7 +21,7 @@ Both the soundboard and voice changer use a similar interface for adding and rem
 
 #### To rebind a hotkey:
 1. Click on the right box containing the assigned key of the hotkey
-2. When the box shows "Listening", press any unassigned keyboard key of your choice to reassign
+2. When the box shows "Press any key", press any unassigned keyboard key of your choice to reassign
 
 <p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/rebind.gif" width="60%"></image></p>
 
@@ -45,15 +45,22 @@ ReVox includes separate sliders for the soundboard and voice changer, allowing y
 ### Settings:
 <p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/soundboardsettings.png" width="60%"></image></p>
 
-1. Record Mic - Toggle whether or not this hotkey records input audio (from your microphone/audio interface)
-2. Record System Audio - Toggle whether or not this hotkey records system audio (from a web browser, game, voice chat etc.)
+1. Mic - Toggle whether or not this hotkey records input audio (from your microphone/audio interface)
+2. System Audio - Toggle whether or not this hotkey records system audio (from a web browser, game, voice chat etc.)
 3. Overlay - Toggle whether or not spamming the hotkey cuts off previous instances of the audio clip. Disable to cut off audio clips
-4. Load a Clip - Select an existing audio clip to assign to the hotkey
+
+### Modifier Key:
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/modkey.png" width="30%"></image></p>
+
+If you want to record over an existing clip, hold the modifier key and the hotkey you want to record over together. This will start a recording. Release the hotkey to stop recording.
 
 ### Editing a Clip:
-* Drag the bottom-left indicator to set the start position of the clip
-* Drag the top-right indicator to set the end position of the clip
+* Drag the left barrier to set the start position of the clip
+* Drag the right barrier to set the end position of the clip
 * Use the play and stop buttons to check your audio
+* Use the load button to load a clip from your files
+* Use the trash button to delete the current clip
+* Move the volume slider to change the clip volume
 <p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/editclip.gif" width="45%"></image></p>
 
 ## Voice Changer:
