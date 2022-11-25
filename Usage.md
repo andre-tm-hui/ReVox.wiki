@@ -43,7 +43,7 @@ ReVox includes separate sliders for the soundboard and voice changer, allowing y
 * To change settings for a hotkey, select the hotkey in the list first
 
 ### Settings:
-<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/soundboardsettings.png" width="60%"></image></p>
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/soundboardsettings.png" width="40%"></image></p>
 
 1. Mic - Toggle whether or not this hotkey records input audio (from your microphone/audio interface)
 2. System Audio - Toggle whether or not this hotkey records system audio (from a web browser, game, voice chat etc.)
