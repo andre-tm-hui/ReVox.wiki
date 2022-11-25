@@ -5,8 +5,8 @@
 * /audiofx/iaudiofx.h
 ## Instructions:
 1. Subclass *IAudioFX*, and reimplement all the virtual functions.
-> *Process(float *buf) - should call the processing function of your own DSP library. Applies the effect in place.
-*Get(std::string item) - returns the float value of the parameter indicated by *item*. This function should map strings to different *Get* functions of your library.
+> * Process(float *buf) - should call the processing function of your own DSP library. Applies the effect in place.
+* Get(std::string item) - returns the float value of the parameter indicated by *item*. This function should map strings to different *Get* functions of your library.
 > Set(std::string item, int val) - sets the value of the parameter indicated by *item*, to *val*. This function should map strings to different *Set* functions of your library, and pre-process the values to be compatible with your library.
 > GetEnabled() - should call a function in your own library, to check if the effect is enabled.
 > SetEnabled(bool enabled) - should call a function in your own library, to set whether the effect is enabled.
