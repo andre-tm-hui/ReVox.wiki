@@ -1,10 +1,11 @@
 ## Reverb
 Make it sound like you're in a big room.
 
-1. Wet/Dry: Change how loud your voice is versus how loud the reverb is
+3. Wet/Dry: Change how loud your voice is versus how loud the reverb is
+5. Wet/Dry: Change how loud your voice is versus how loud the reverb is
 2. Roomsize: Change how "big" the room is - the larger the room, the more emphasized the reverb
-3. Width: Change how "wide" the room is - a lower value means the reverb is more concentrated in front of you, and vice versa
-4. Damp: Change how quickly the reverb is dampened - how fast it decays
+4. Width: Change how "wide" the room is - a lower value means the reverb is more concentrated in front of you, and vice versa
+
 <p align="center"><image src="https://github.com/andre-tm-hui/VirtualSnS/blob/master/images/reverb.png" width="60%"></image></p>
 
 ## Autotune
