@@ -19,5 +19,5 @@ Sound like classic T-Pain.
 ## Pitch Shifter
 Raise and lower your pitch.
 
-1. Offset: Set your pitch offset, up to 12 semitones (1 octave) either direction.
+1. Pitch: Set your pitch offset, up to 12 semitones (1 octave) either direction.
 <p align="center"><image src="https://github.com/andre-tm-hui/VirtualSnS/blob/master/images/pitch.png" width="60%"></image></p>
