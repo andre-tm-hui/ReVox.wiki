@@ -1,8 +1,10 @@
 ### Adding Voice Changer Effects:
 ## Files involved:
-* /interface/fxmanager.cpp
-* /interface/fxmanager.h
-* /audiofx/iaudiofx.h
+* interface/fxmanager.cpp
+* interface/fxmanager.h
+* audiofx/iaudiofx.h
+* *Your own DSP library*
+
 ## Instructions:
 1. Subclass *IAudioFX*, and reimplement all the virtual functions.
 > * Process(float *buf) - should call the processing function of your own DSP library. Applies the effect in place.
