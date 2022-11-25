@@ -34,4 +34,4 @@ Currently 2 widgets are available. If more specific widgets are needed, let me k
 * *max* - an integer representing the maximum value this parameter can take
 
 ***
-### UI Testing:
+# UI Testing:
