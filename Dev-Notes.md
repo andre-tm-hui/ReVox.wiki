@@ -109,3 +109,47 @@ Currently 2 widgets are available. If more specific widgets are needed, let me k
       * Expect selected clip's playback volume to change, and nothing else
 
 ## Voice Changer:
+* Monitor Slider
+  * Increase/decrease slider
+    * Voice volume should change accordingly
+* Hotkey Test
+  * Select
+    * "Off" key
+      * Expect all effects to be off and uneditable
+      * Expect remove button to be disabled
+    * Normal key
+      * Expect effects assigned to that key to become disabled
+      * Expect values of the widgets to be updated
+* Tab Widget
+  * Toggle enabled
+    * Expect effect to show up in overlay HUD
+    * Expect tab light to light up when enabled, turn off when disabled
+  * Parameter changed
+    * Expect effect to sound different
+    * Expect json to be updated
+
+## Settings Menu:
+* Output Device
+  * Expect json to be updated
+* HUD
+  * Change position
+    * Expect position to change on main monitor
+  * Disable
+    * Expect no HUD
+  * Enable
+    * When no effects active
+      * Expect no HUD
+    * When an effect is active
+      * Expect HUD to pop up
+* Start with Windows
+  * Enable
+    * Expect shortcut to be generated in Startup folder
+  * Disable
+    * Expect no shortcut in Startup folder
+* Reset
+  * Expect audio to cut off momentarily and then return
+* Check for Updates
+  * Button pressed
+    * Expect popup window to appear momentarily notifying of new updates
+  * Autocheck for Updates
+    * Restart the app, and expect the popup window to appear if an update is available, otherwise expect no popup windows
