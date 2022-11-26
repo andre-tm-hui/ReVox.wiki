@@ -39,5 +39,73 @@ Currently 2 widgets are available. If more specific widgets are needed, let me k
 ## Basic Functionality:
 * Add Bind
   * With 0/1+ items in list
+* Remove Bind - check all remaining binds are still correct
+  * Remove with no bind selected
+    * Expect no response/change
+  * Remove 1st bind in list of 2
+    * Expect 2nd bind left in list
+  * Remove 2nd bind in list of 3
+    * Expect 1st and 3rd bind left
+  * Remove last bind in list of 2
+    * Expect 1st bind left
+  * Remove last remaining bind
+    * Expect no binds left
+* Rebind
+  * To unused key
+    * Expect key to be rebinded
+  * To used key
+    * Expect key to be ignored
+  * Cancel with Esc
+    * Expect key to return to previous state
+  * Clear with Bkspc
+    * Expect key to show "None"
 
 ## Soundboard:
+* Monitor Slider
+  * Increase/decrease slider
+    * Clip volume should change with slider
+* Hotkey Test
+  * Select
+    * From no hotkey selected
+      * Expect soundboard settings panel to refresh
+    * Currently selected hotkey
+      * Expect no change
+    * Unselected hotkey
+      * Expect soundboard settings panel to refresh
+  * Soundboard Settings
+    * Select hotkey with no clip
+      * Expect no waveform, play button disabled, trash button disabled, clip volume disabled
+      * Expect load file enabled, stop playback enabled, checkbox settings enabled, modifier key enabled
+    * Select hotkey with clip
+      * Expect all soundboard settings panel elements to be enabled
+    * Checkbox Settings
+      * Toggle Mic/Sys Audio
+        * Test by recording clips to that hotkey and ensuring behavior is as intended
+      * Toggle overlap
+        * Test by playing back the clip and ensuring behavior is as intended
+    * Modifier Key
+      * Bind/Unbind/Rebind
+        * Check json file for appropriate updates
+      * Record over hotkey
+        * Hold mod key with any soundboard hotkey and check if a new clip is recorded
+    * Load File
+      * Select 48000Hz .mp3
+      * Select 44100Hz .mp3
+      * Select 48000Hz .wav
+      * Select 44100Hz .wav
+      * Load over empty clip
+        * Expect clip to be loaded, waveform, play button, trash button, clip volume become enabled
+      * Load over existing clip
+        * Expect current clip to be overrided
+      * Cancel loading
+        * Expect no changes
+    * Delete File
+      * Expect waveform, play button, trash button, clip volume to become disabled
+    * Play button
+      * Expect sample assigned to selected hotkey to be played
+    * Stop button
+      * Expect all clips to be stopped
+    * Volume slider
+      * Expect selected clip's playback volume to change, and nothing else
+
+## Voice Changer:
