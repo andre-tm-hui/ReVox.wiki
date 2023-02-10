@@ -54,6 +54,11 @@ ReVox includes separate sliders for the soundboard and voice changer, allowing y
 
 If you want to record over an existing clip, hold the modifier key and the hotkey you want to record over together. This will start a recording. Release the hotkey to stop recording.
 
+### Modifier Key:
+<p align="center"><image src="https://github.com/andre-tm-hui/ReVox/blob/master/images/padding.png" width="30%"></image></p>
+
+Useful for when you hear something that you want to add to your soundboard, but couldn't react fast enough. This allows you to record sounds that occurred before you pressed record, up to 5 seconds.
+
 ### Editing a Clip:
 * Drag the left barrier to set the start position of the clip
 * Drag the right barrier to set the end position of the clip
